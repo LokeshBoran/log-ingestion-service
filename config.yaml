@@ -1,0 +1,2 @@
+API_ENDPOINT=https://jsonplaceholder.typicode.com/posts
+INTERVAL=1m

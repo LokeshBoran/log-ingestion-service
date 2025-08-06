@@ -1,0 +1,12 @@
+openapi: 3.0.0
+info:
+  title: Log Ingestion Service API
+  version: 1.0.0
+  description: API for managing log ingestion.
+paths:
+  /ingest:
+    post:
+      summary: Trigger manual ingestion
+      responses:
+        '200':
+          description: Success
